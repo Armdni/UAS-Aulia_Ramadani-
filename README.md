@@ -1,1 +1,0 @@
-# UAS-Aulia_Ramadani-
